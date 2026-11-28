@@ -4,6 +4,10 @@ smartwatch=input("enter smartwatch price:")
 
 total = shoes + smartphone + smartwatch
 
-print("enter shoes price", shoe_price)
-print("enter smartphone price", smartphone_price)
-print("enter smartwatch price", smartwatch_price)
+print("enter shoes price",shoes)
+print("enter smartphone price",smartphone)
+print("enter smartwatch price",smartwatch)
+
+Blutooth=input("enter Bluetooth price:")
+total = shoes + smartphone + smartwatch + Blutooth
+print("Total price of all products:", total)
