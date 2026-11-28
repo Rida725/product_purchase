@@ -1,13 +1,15 @@
-shoes=input("enter shoes price:")
-smartphone=input("enter smartphone price: ")
-smartwatch=input("enter smartwatch price:")
+def product_purchase(smartwatch_price, smartphone_price, shoes_price):
+    return smartwatch_price + smartphone_price + shoes_price
 
-total = shoes + smartphone + smartwatch
+shoes_price = 100
+smartphone_price = 200
+smartwatch_price = 300
 
-print("enter shoes price",shoes)
-print("enter smartphone price",smartphone)
-print("enter smartwatch price",smartwatch)
-
-Blutooth=input("enter Bluetooth price:")
-total = shoes + smartphone + smartwatch + Blutooth
+total = product_purchase(smartwatch_price, smartphone_price, shoes_price)
 print("Total price of all products:", total)
+
+bluetooth_speaker_price = 150
+total_with_speaker = product_purchase(smartwatch_price, smartphone_price, shoes_price) + bluetooth_speaker_price
+print("Total price of all products including Bluetooth speaker:", total_with_speaker)
+
+
